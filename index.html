@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuadrados Superpuestos</title>
+    <style>
+        .contenedor-grid {
+  display: grid;
+  /* Crea 3 columnas de igual tamaño */
+  grid-template-columns: repeat(3, 1fr); 
+  /* Espacio entre los rectángulos */
+  gap: 10px; 
+  padding: 20px;
+  max-width: 600px; /* Ajusta el ancho según necesites */
+}
+
+.caja {
+  background-color: #6a329b; /* El color morado de la imagen */
+  color: white;
+  padding: 20px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  font-size: 24px;
+}
+    </style>
+</head>
+<body>
+    <div class="contenedor-grid">
+  <div class="caja">1</div>
+  <div class="caja">2</div>
+  <div class="caja">3</div>
+  <div class="caja">4</div>
+  <div class="caja">5</div>
+  <div class="caja">6</div>
+  <div class="caja">7</div>
+</div>
+   
+
+</body>
+</html>
